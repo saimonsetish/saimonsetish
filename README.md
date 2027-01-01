@@ -33,3 +33,7 @@ Website for a service in Astana that helps with everyday tasks, moving and erran
 ## Working on now
 
 - **BandCraft**: an IELTS practice platform with mock tests, tutor review and a school CRM. `Next.js` `TypeScript` `Supabase`
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/adil-zharas-0b11453b3/)
